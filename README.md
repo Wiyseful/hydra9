@@ -1,3 +1,5 @@
+![Hydra9: a self-healing web server in C++ on Linux](docs/hydra9.png)
+
 # Hydra9
 
 A self-healing, multi-process web server in C++, built on raw Linux system calls. No frameworks and no networking libraries.
